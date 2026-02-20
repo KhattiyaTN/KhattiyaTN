@@ -7,6 +7,8 @@ Sometimes, stepping back is just preparation for a stronger leap forward.
 
 ## Programming Languages
 [<img src="https://skillicons.dev/icons?i=c" alt="C" />](https://en.cppreference.com/w/c)
+[<img src="https://skillicons.dev/icons?i=cpp" alt="C++" />](https://en.cppreference.com/w/cpp)
+[<img src="https://skillicons.dev/icons?i=cs" alt="C#" />](https://learn.microsoft.com/dotnet/csharp/)
 [<img src="https://skillicons.dev/icons?i=css" alt="CSS" />](https://developer.mozilla.org/docs/Web/CSS)
 [<img src="https://skillicons.dev/icons?i=js" alt="JavaScript" />](https://developer.mozilla.org/docs/Web/JavaScript)
 [<img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" />](https://www.typescriptlang.org/docs/)
