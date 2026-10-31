@@ -14,7 +14,11 @@ Sometimes, stepping back is just preparation for a stronger leap forward.
 [<img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" />](https://www.typescriptlang.org/docs/)
 [<img src="https://skillicons.dev/icons?i=go" alt="Go" />](https://go.dev/doc/)
 
-## Frontend Tools
+## MOBILE Tools
+[<img src="https://skillicons.dev/icons?i=react" alt="React Native" />](https://reactnative.dev/)
+[<img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />](https://flutter.dev/)
+
+## WEB Frontend Tools
 [<img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" />](https://vuejs.org/)
 [<img src="https://skillicons.dev/icons?i=nuxt" alt="Nuxt.js" />](https://nuxt.com/)
 [<img src="https://skillicons.dev/icons?i=react" alt="React" />](https://react.dev/)
