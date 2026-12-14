@@ -30,7 +30,6 @@ Sometimes, stepping back is just preparation for a stronger leap forward.
 [<img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" />](https://laravel.com/docs)
 [<img src="https://skillicons.dev/icons?i=express" alt="Express.js" />](https://expressjs.com/)
 [<img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />](https://nodejs.org/en/docs)
-[<img src="https://go-skill-icons.vercel.app/api/icons?i=fiber" alt="Fiber" width="48" height="48" />](https://gofiber.io/)
 [<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />](https://dev.mysql.com/doc/)
 [<img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" />](https://www.prisma.io/docs/)
 
